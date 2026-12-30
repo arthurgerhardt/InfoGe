@@ -1,9 +1,9 @@
 
   const frases = [
-    "Reparo ",
-    "Reparo com garantia longa",
-    "Reparo com preços justos",
-    "Reparo com hora marcada"
+    "Loja de informática e assistência técnica",
+    "Papelaria",
+    "Gráfica e serviços de impressão",
+    "Serviços de TI e suporte técnico"
   ];
 
   let index = 0;
